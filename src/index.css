@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+ @plugin "daisyui" {
+   themes: dark --default, light --prefersdark;
+ }
+
+:root {
+  font-family: 'Mulish', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  /* height: 100%; */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+body {
+  height: 100vh;
+}
