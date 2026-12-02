@@ -1,36 +1,96 @@
+
 import React from 'react'
 
 const Nav = () => {
   return (
-    <div className="navbar bg-base-100 shadow-sm">
+    <div className="navbar bg-base-100 shadow-sm px-4 md:px-8 lg:px-12 min-h-20">
+
+      {/* LEFT: LOGO */}
       <div className="navbar-start">
-        <div className="dropdown">
-          <div tabIndex={0} role="button" className="btn btn-ghost btn-circle">
-            <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h7" /> </svg>
-          </div>
+        <a href="/" className="flex items-center">
+          <img
+            src="/logo.png"
+            alt="LessonVault"
+            className="w-36 sm:w-44 h-auto object-contain"
+          />
+        </a>
+      </div>
+
+      {/* RIGHT: DROPDOWN */}
+      <div className="navbar-end">
+        <div className="dropdown dropdown-end">
+
+          <button
+            tabIndex={0}
+            type="button"
+            aria-label="Open navigation menu"
+            className="btn btn-ghost btn-circle hover:bg-base-200"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-6 h-6 text-base-content"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+
           <ul
-            tabIndex="-1"
-            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-            <li><a>Homepage</a></li>
-            <li><a>Portfolio</a></li>
-            <li><a>About</a></li>
+            tabIndex={0}
+            className="dropdown-content menu bg-base-100 rounded-xl z-50 mt-4 w-60 p-3 shadow-xl border border-base-200 gap-1"
+          >
+            <li>
+              <a href="/" className="rounded-lg font-medium py-3">
+                Home
+              </a>
+            </li>
+
+            <li>
+              <a href="/lessons" className="rounded-lg font-medium py-3">
+                Browse Lesson Notes
+              </a>
+            </li>
+
+            <li>
+              <a href="/subjects" className="rounded-lg font-medium py-3">
+                Subjects
+              </a>
+            </li>
+
+            <li>
+              <a href="/about" className="rounded-lg font-medium py-3">
+                About Us
+              </a>
+            </li>
+
+            <li>
+              <a href="/contact" className="rounded-lg font-medium py-3">
+                Contact
+              </a>
+            </li>
+
+            <div className="divider my-1"></div>
+
+            <li>
+              <a
+                href="/login"
+                className="rounded-lg font-semibold text-white bg-[#0B2854] hover:bg-[#123B70] py-3"
+              >
+                Teacher Login
+              </a>
+            </li>
           </ul>
+
         </div>
       </div>
-      <div className="navbar-center">
-        <a className="btn btn-ghost text-xl">Nav</a>
-      </div>
-      <div className="navbar-end">
-        <button className="btn btn-ghost btn-circle">
-          <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /> </svg>
-        </button>
-        <button className="btn btn-ghost btn-circle">
-          <div className="indicator">
-            <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" /> </svg>
-            <span className="badge badge-xs badge-primary indicator-item"></span>
-          </div>
-        </button>
-      </div>
+
     </div>
   )
 }
