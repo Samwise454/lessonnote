@@ -24,6 +24,7 @@ import {
   faLaptop,
   faLayerGroup
 } from '@fortawesome/free-solid-svg-icons';
+import { Link } from 'react-router-dom';
 
 const Home = () => {
 
@@ -132,13 +133,10 @@ const Home = () => {
 
                 <div className="flex flex-col sm:flex-row gap-4 mt-9">
 
-                  <a
-                    href="/login"
-                    className="inline-flex items-center justify-center gap-3 bg-[#0B2854] hover:bg-[#123B70] text-white px-7 py-4 rounded-xl font-semibold shadow-lg shadow-blue-900/10 transition-all duration-300 hover:-translate-y-1"
-                  >
+                  <Link to={"/lessons"} className="inline-flex items-center justify-center gap-3 bg-[#0B2854] hover:bg-[#123B70] text-white px-7 py-4 rounded-xl font-semibold shadow-lg shadow-blue-900/10 transition-all duration-300 hover:-translate-y-1">
                     Access Your Materials
-                    <FontAwesomeIcon icon={faArrowRight} />
-                  </a>
+                    <FontAwesomeIcon icon={faArrowRight} />                  
+                  </Link>
 
                   <a
                     href="#how-it-works"
@@ -596,13 +594,10 @@ const Home = () => {
               educational resources available to you on LessonVault.
             </p>
 
-            <a
-              href="/login"
-              className="inline-flex items-center justify-center gap-3 mt-9 bg-green-600 hover:bg-green-700 text-white font-bold px-9 py-4 rounded-xl shadow-lg shadow-green-600/20 transition-all duration-300 hover:-translate-y-1"
-            >
-              Sign In to LessonVault
-              <FontAwesomeIcon icon={faArrowRight} />
-            </a>
+            <Link to={"/login"} className="inline-flex items-center justify-center gap-3 mt-9 bg-green-600 hover:bg-green-700 text-white font-bold px-9 py-4 rounded-xl shadow-lg shadow-green-600/20 transition-all duration-300 hover:-translate-y-1">
+                Sign In to LessonVault
+                <FontAwesomeIcon icon={faArrowRight} />
+            </Link>
 
             <p className="text-xs text-slate-400 mt-6 flex items-center justify-center gap-2">
               <FontAwesomeIcon icon={faLock} />
